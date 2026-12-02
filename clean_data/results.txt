@@ -1,0 +1,5 @@
+2020,Swimming,USA,Gold,11
+2020,Athletics,Jamaica,Gold,4
+2020,Gymnastics,Japan,Silver,7
+2016,Cycling,Great Britain,Gold,6
+2016,Rowing,Germany,Bronze,3
